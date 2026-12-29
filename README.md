@@ -1,32 +1,31 @@
-# React + TypeScript + Vite
+# Mini-boutique React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Description
 
-Currently, two official plugins are available:
+Mini-boutique développée avec React, TypeScript et Vite. Elle permet d'afficher des produits, de les ajouter au panier, de les retirer et de rechercher des produits par nom ou catégorie.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Installation
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Lancement du projet
+
+```bash
+npm run dev
+```
+
+## Comparaison entre les ateliers 1 et 2
+
+### 1. Combien de fois écriviez-vous afficherPanier() ou afficherCatalogue() dans l'atelier 1 ? Et dans l'atelier 2 ?
+
+Dans l'atelier 1, il fallait appeler manuellement les fonctions d'affichage après les modifications. Dans l'atelier 2, React actualise automatiquement l'affichage lorsque l'état change.
+
+### 2. Quels fichiers sont identiques dans les deux ateliers ? Pourquoi ?
+
+Les fichiers `types.ts`, `catalogue.ts`, `outils.ts` et `panier.ts` sont identiques. Ils contiennent les types, les données et les fonctions de calcul, indépendamment de la technologie utilisée pour afficher la boutique.
+
+### 3. Citez un avantage de React que vous avez ressenti, et une difficulté.
+
+Un avantage de React est la séparation de l'application en composants réutilisables et la mise à jour automatique de l'affichage. Une difficulté a été de comprendre les props, les états et la communication entre les composants.
